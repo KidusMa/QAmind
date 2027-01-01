@@ -1,0 +1,324 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ---------------------------------------------------------------- Tokens */
+
+:root {
+  color-scheme: light;
+  --background: #f4f8f8;
+  --foreground: #0d1b1f;
+  --card: #ffffff;
+  --raised: #ffffff;
+  --muted: #e9f0f0;
+  --muted-foreground: #51656b;
+  --border: #dae4e5;
+  --input: #84989d;
+  --primary: #076a6c;
+  --primary-hover: #05585b;
+  --primary-foreground: #ffffff;
+  --primary-soft: #d9eeec;
+  --destructive: #b3261e;
+  --destructive-soft: #fbe6e3;
+  --ring: #076a6c;
+  /* The highlighter: selected passages, the logo, and nothing else. */
+  --marker: #ffe45c;
+  --marker-ink: #14212a;
+  --marker-soft: #fdf3b4;
+  --high: #b3261e;
+  --medium: #845000;
+  --medium-soft: #fbeed3;
+  --low: #51656b;
+  /* Marks in charts. Checked for colour-blind readers in this order: failed, passed, blocked. */
+  --chart-failed: #d1453b;
+  --chart-passed: #0b8f7f;
+  --chart-blocked: #b87a00;
+  --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='white' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5l3 3 6-7'/%3E%3C/svg%3E");
+  --glow-1: #63d6c8;
+  --glow-2: #8fd0f5;
+  --glow-3: #ffe45c;
+  --glow-strength: 0.3;
+  --glass: rgb(255 255 255 / 0.72);
+  --shadow-ink: 13 40 46;
+  --shadow-card: 0 1px 2px rgb(var(--shadow-ink) / 0.05), 0 4px 16px -6px rgb(var(--shadow-ink) / 0.08);
+  --shadow-lift: 0 2px 4px rgb(var(--shadow-ink) / 0.05), 0 16px 32px -12px rgb(var(--shadow-ink) / 0.18);
+  --shadow-overlay: 0 4px 12px rgb(var(--shadow-ink) / 0.08), 0 32px 64px -16px rgb(var(--shadow-ink) / 0.32);
+}
+
+.dark {
+  color-scheme: dark;
+  --background: #081013;
+  --foreground: #e4eeef;
+  --card: #0f191c;
+  --raised: #152327;
+  --muted: #1a282c;
+  --muted-foreground: #96abb0;
+  --border: #203036;
+  --input: #5b7178;
+  --primary: #62d8ca;
+  --primary-hover: #84e5d9;
+  --primary-foreground: #03211e;
+  --primary-soft: #12322f;
+  --destructive: #ff9a90;
+  --destructive-soft: #3b1a18;
+  --ring: #62d8ca;
+  --marker-soft: #4a4418;
+  --high: #ff9a90;
+  --medium: #f1bd6a;
+  --medium-soft: #35280f;
+  --low: #96abb0;
+  --chart-failed: #ef6a62;
+  --chart-passed: #1fa89b;
+  --chart-blocked: #c98a12;
+  --check: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='%2303211e' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M3.5 8.5l3 3 6-7'/%3E%3C/svg%3E");
+  --glow-1: #0f8f85;
+  --glow-2: #1d5f8f;
+  --glow-3: #8f7f1c;
+  --glow-strength: 0.24;
+  --glass: rgb(12 21 24 / 0.72);
+  --shadow-ink: 0 0 0;
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.3), inset 0 1px 0 rgb(255 255 255 / 0.03);
+  --shadow-lift: 0 16px 32px -12px rgb(0 0 0 / 0.7), inset 0 1px 0 rgb(255 255 255 / 0.05);
+  --shadow-overlay: 0 32px 64px -16px rgb(0 0 0 / 0.8), inset 0 1px 0 rgb(255 255 255 / 0.06);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-raised: var(--raised);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary-soft: var(--primary-soft);
+  --color-destructive: var(--destructive);
+  --color-destructive-soft: var(--destructive-soft);
+  --color-ring: var(--ring);
+  --color-marker: var(--marker);
+  --color-marker-ink: var(--marker-ink);
+  --color-marker-soft: var(--marker-soft);
+  --color-high: var(--high);
+  --color-medium: var(--medium);
+  --color-medium-soft: var(--medium-soft);
+  --color-low: var(--low);
+  --color-chart-failed: var(--chart-failed);
+  --color-chart-passed: var(--chart-passed);
+  --color-chart-blocked: var(--chart-blocked);
+  --font-sans: "Mona Sans Variable", system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+  --shadow-card: var(--shadow-card);
+  --shadow-lift: var(--shadow-lift);
+  --shadow-overlay: var(--shadow-overlay);
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.25rem;
+  --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --default-transition-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --default-transition-duration: 160ms;
+
+  --animate-rise: rise 420ms var(--ease-out) backwards;
+  --animate-fade: fade 200ms var(--ease-out);
+  --animate-pop: pop 180ms var(--ease-out);
+  --animate-pop-out: pop 120ms ease-in reverse forwards;
+  --animate-fade-out: fade 120ms ease-in reverse forwards;
+  --animate-dialog: dialog 220ms var(--ease-out);
+  --animate-sheet: sheet 320ms var(--ease-out);
+  --animate-sheet-out: sheet 180ms ease-in reverse forwards;
+  --animate-sheet-left: sheet-left 280ms var(--ease-out);
+  --animate-sheet-left-out: sheet-left 180ms ease-in reverse forwards;
+  --animate-shimmer: shimmer 1.8s linear infinite;
+  --animate-drift: drift 24s ease-in-out infinite alternate;
+  --animate-float: float 7s ease-in-out infinite alternate;
+  --animate-live: live 2s var(--ease-out) infinite;
+  --animate-grow-x: grow-x 700ms var(--ease-out) backwards;
+  --animate-grow-y: grow-y 520ms var(--ease-out) backwards;
+  --animate-highlight: highlight 900ms var(--ease-out) 300ms backwards;
+
+  @keyframes rise { from { opacity: 0; transform: translateY(10px); } }
+  @keyframes fade { from { opacity: 0; } }
+  @keyframes pop { from { opacity: 0; transform: scale(0.96) translateY(-2px); } }
+  @keyframes dialog { from { opacity: 0; transform: scale(0.97) translateY(8px); } }
+  @keyframes sheet { from { transform: translateX(100%); } }
+  @keyframes sheet-left { from { transform: translateX(-100%); } }
+  @keyframes shimmer { from { transform: translateX(-100%); } to { transform: translateX(100%); } }
+  @keyframes drift { from { transform: translate3d(-4%, -3%, 0) scale(1); } to { transform: translate3d(6%, 5%, 0) scale(1.15); } }
+  @keyframes float { from { transform: translateY(-6px); } to { transform: translateY(6px); } }
+  @keyframes live { from { transform: scale(1); opacity: 0.6; } to { transform: scale(2.6); opacity: 0; } }
+  @keyframes grow-x { from { transform: scaleX(0); } }
+  @keyframes grow-y { from { transform: scaleY(0); } }
+  @keyframes highlight { from { background-size: 0% 100%; } }
+}
+
+/* ---------------------------------------------------------------- Base */
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    scroll-padding-top: 5rem;
+    scrollbar-color: var(--input) transparent;
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-feature-settings: "ss01", "cv05";
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  button:not(:disabled),
+  summary,
+  select:not(:disabled) {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+  ::selection {
+    background: var(--marker);
+    color: var(--marker-ink);
+  }
+  /* Expanding sections open and close smoothly where the browser can do it. */
+  details {
+    interpolate-size: allow-keywords;
+  }
+  details::details-content {
+    block-size: 0;
+    overflow: clip;
+    opacity: 0;
+    transition:
+      block-size 260ms var(--ease-out),
+      opacity 200ms,
+      content-visibility 260ms allow-discrete;
+  }
+  details[open]::details-content {
+    block-size: auto;
+    opacity: 1;
+  }
+  summary {
+    list-style: none;
+  }
+  summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+/* ---------------------------------------------------------------- Utilities */
+
+@utility glass {
+  background: var(--glass);
+  backdrop-filter: blur(16px) saturate(1.6);
+}
+
+/* Set --i on the element to stagger its entrance. */
+@utility stagger {
+  animation-delay: calc(min(var(--i, 0), 12) * 45ms);
+}
+
+/* Rises into view while scrolling. Without support, it is simply there. */
+@utility reveal {
+  @supports (animation-timeline: view()) {
+    animation: rise linear both;
+    animation-timeline: view();
+    animation-range: entry 0% entry 45%;
+  }
+}
+
+/* A light that follows the pointer over a card. Spotlight in components/ui/card.tsx sets --x and --y. */
+@utility spotlight {
+  &::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    pointer-events: none;
+    opacity: 0;
+    transition: opacity 240ms;
+    background: radial-gradient(
+      22rem circle at var(--x, 50%) var(--y, 0%),
+      color-mix(in oklab, var(--glow-1) 22%, transparent),
+      transparent 70%
+    );
+  }
+  &:hover::before {
+    opacity: 1;
+  }
+}
+
+@utility skeleton {
+  position: relative;
+  overflow: hidden;
+  background: var(--muted);
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, transparent, color-mix(in oklab, var(--card) 70%, transparent), transparent);
+    animation: var(--animate-shimmer);
+  }
+}
+
+@utility highlighter {
+  background: linear-gradient(var(--marker), var(--marker)) no-repeat 0 50% / 100% 100%;
+  color: var(--marker-ink);
+}
+
+/* ---------------------------------------------------------------- Page transitions */
+
+::view-transition-group(*) {
+  animation-duration: 260ms;
+  animation-timing-function: cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+::view-transition-old(.page) {
+  animation: fade 90ms ease-in reverse both;
+}
+::view-transition-new(.page) {
+  animation: rise 280ms cubic-bezier(0.2, 0.8, 0.2, 1) 60ms both;
+}
+/* The new colours spread from the button that was pressed. */
+html[data-theme-change]::view-transition-old(root) {
+  animation: none;
+}
+html[data-theme-change]::view-transition-new(root) {
+  animation: theme 420ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+@keyframes theme {
+  from {
+    clip-path: circle(0 at var(--theme-x) var(--theme-y));
+  }
+  to {
+    clip-path: circle(150vmax at var(--theme-x) var(--theme-y));
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  ::before,
+  ::after,
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*) {
+    animation-duration: 0.01ms !important;
+    animation-delay: 0ms !important;
+    animation-iteration-count: 1 !important;
+    animation-timeline: auto !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media (prefers-reduced-transparency: reduce) {
+  :root,
+  .dark {
+    --glass: var(--card);
+  }
+}

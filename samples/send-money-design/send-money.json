@@ -1,0 +1,2073 @@
+{
+ "name": "Send money",
+ "version": "1",
+ "document": {
+  "id": "0:0",
+  "name": "Document",
+  "type": "DOCUMENT",
+  "children": [
+   {
+    "id": "0:1",
+    "name": "Send money",
+    "type": "CANVAS",
+    "children": [
+     {
+      "id": "1:23",
+      "name": "1 Choose payee",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 0,
+       "width": 390,
+       "height": 844
+      },
+      "fills": [
+       {
+        "type": "SOLID",
+        "blendMode": "NORMAL",
+        "color": {
+         "r": 0.9529411764705882,
+         "g": 0.9647058823529412,
+         "b": 0.9686274509803922,
+         "a": 1
+        }
+       }
+      ],
+      "strokes": [],
+      "children": [
+       {
+        "id": "1:21",
+        "name": "Back button",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+         "x": 20,
+         "y": 56,
+         "width": 44,
+         "height": 44
+        },
+        "fills": [],
+        "strokes": [],
+        "interactions": [
+         {
+          "trigger": {
+           "type": "ON_CLICK"
+          },
+          "actions": []
+         }
+        ],
+        "children": [
+         {
+          "id": "1:20",
+          "name": "Vector",
+          "type": "VECTOR",
+          "absoluteBoundingBox": {
+           "x": 24,
+           "y": 71,
+           "width": 12,
+           "height": 12
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.12941176470588237,
+             "b": 0.16470588235294117,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": []
+         }
+        ]
+       },
+       {
+        "id": "1:22",
+        "name": "Send money",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 76,
+         "y": 64,
+         "width": 250,
+         "height": 28
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.12941176470588237,
+           "b": 0.16470588235294117,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Send money",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 600,
+         "fontSize": 20,
+         "textAlignHorizontal": "LEFT",
+         "lineHeightPx": 28
+        }
+       },
+       {
+        "id": "1:3",
+        "name": "Search field",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 20,
+         "y": 140,
+         "width": 350,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 1.0,
+           "g": 1.0,
+           "b": 1.0,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.8274509803921568,
+           "g": 0.8666666666666667,
+           "b": 0.8823529411764706,
+           "a": 1
+          }
+         }
+        ],
+        "cornerRadius": 8,
+        "children": [
+         {
+          "id": "1:2",
+          "name": "Name or account number",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 36,
+           "y": 153,
+           "width": 318,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.6039215686274509,
+             "g": 0.6588235294117647,
+             "b": 0.6862745098039216,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Name or account number",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 400,
+           "fontSize": 16,
+           "textAlignHorizontal": "LEFT",
+           "lineHeightPx": 22
+          }
+         }
+        ],
+        "strokeWeight": 1,
+        "componentId": "9:2"
+       },
+       {
+        "id": "1:17",
+        "name": "Payee list",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+         "x": 20,
+         "y": 190,
+         "width": 350,
+         "height": 333
+        },
+        "fills": [],
+        "strokes": [],
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 15,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "children": [
+         {
+          "id": "1:7",
+          "name": "Payee row",
+          "type": "FRAME",
+          "absoluteBoundingBox": {
+           "x": 20,
+           "y": 190,
+           "width": 350,
+           "height": 72
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "cornerRadius": 8,
+          "interactions": [
+           {
+            "trigger": {
+             "type": "ON_CLICK"
+            },
+            "actions": []
+           }
+          ],
+          "children": [
+           {
+            "id": "1:5",
+            "name": "Maria Santos",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 36,
+             "y": 202,
+             "width": 240,
+             "height": 22
+            },
+            "fills": [
+             {
+              "type": "SOLID",
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.0784313725490196,
+               "g": 0.12941176470588237,
+               "b": 0.16470588235294117,
+               "a": 1
+              }
+             }
+            ],
+            "strokes": [],
+            "characters": "Maria Santos",
+            "style": {
+             "fontFamily": "IBM Plex Sans",
+             "fontWeight": 500,
+             "fontSize": 16,
+             "textAlignHorizontal": "LEFT",
+             "lineHeightPx": 22
+            }
+           },
+           {
+            "id": "1:6",
+            "name": "Added 12 March",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 36,
+             "y": 228,
+             "width": 240,
+             "height": 20
+            },
+            "fills": [
+             {
+              "type": "SOLID",
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.6039215686274509,
+               "g": 0.6588235294117647,
+               "b": 0.6862745098039216,
+               "a": 1
+              }
+             }
+            ],
+            "strokes": [],
+            "characters": "Added 12 March",
+            "style": {
+             "fontFamily": "IBM Plex Sans",
+             "fontWeight": 400,
+             "fontSize": 14,
+             "textAlignHorizontal": "LEFT",
+             "lineHeightPx": 20
+            }
+           }
+          ]
+         },
+         {
+          "id": "1:10",
+          "name": "Payee row",
+          "type": "FRAME",
+          "absoluteBoundingBox": {
+           "x": 20,
+           "y": 277,
+           "width": 350,
+           "height": 72
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "cornerRadius": 8,
+          "interactions": [
+           {
+            "trigger": {
+             "type": "ON_CLICK"
+            },
+            "actions": []
+           }
+          ],
+          "children": [
+           {
+            "id": "1:8",
+            "name": "Oak Street Dental",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 36,
+             "y": 289,
+             "width": 240,
+             "height": 22
+            },
+            "fills": [
+             {
+              "type": "SOLID",
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.0784313725490196,
+               "g": 0.12941176470588237,
+               "b": 0.16470588235294117,
+               "a": 1
+              }
+             }
+            ],
+            "strokes": [],
+            "characters": "Oak Street Dental",
+            "style": {
+             "fontFamily": "IBM Plex Sans",
+             "fontWeight": 500,
+             "fontSize": 16,
+             "textAlignHorizontal": "LEFT",
+             "lineHeightPx": 22
+            }
+           },
+           {
+            "id": "1:9",
+            "name": "Added 2 May",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 36,
+             "y": 315,
+             "width": 240,
+             "height": 20
+            },
+            "fills": [
+             {
+              "type": "SOLID",
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.6039215686274509,
+               "g": 0.6588235294117647,
+               "b": 0.6862745098039216,
+               "a": 1
+              }
+             }
+            ],
+            "strokes": [],
+            "characters": "Added 2 May",
+            "style": {
+             "fontFamily": "IBM Plex Sans",
+             "fontWeight": 400,
+             "fontSize": 14,
+             "textAlignHorizontal": "LEFT",
+             "lineHeightPx": 20
+            }
+           }
+          ]
+         },
+         {
+          "id": "1:13",
+          "name": "Payee row",
+          "type": "FRAME",
+          "absoluteBoundingBox": {
+           "x": 20,
+           "y": 364,
+           "width": 350,
+           "height": 72
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "cornerRadius": 8,
+          "interactions": [
+           {
+            "trigger": {
+             "type": "ON_CLICK"
+            },
+            "actions": []
+           }
+          ],
+          "children": [
+           {
+            "id": "1:11",
+            "name": "J. Lindqvist",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 36,
+             "y": 376,
+             "width": 240,
+             "height": 22
+            },
+            "fills": [
+             {
+              "type": "SOLID",
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.0784313725490196,
+               "g": 0.12941176470588237,
+               "b": 0.16470588235294117,
+               "a": 1
+              }
+             }
+            ],
+            "strokes": [],
+            "characters": "J. Lindqvist",
+            "style": {
+             "fontFamily": "IBM Plex Sans",
+             "fontWeight": 500,
+             "fontSize": 16,
+             "textAlignHorizontal": "LEFT",
+             "lineHeightPx": 22
+            }
+           },
+           {
+            "id": "1:12",
+            "name": "Added yesterday",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 36,
+             "y": 402,
+             "width": 240,
+             "height": 20
+            },
+            "fills": [
+             {
+              "type": "SOLID",
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.6039215686274509,
+               "g": 0.6588235294117647,
+               "b": 0.6862745098039216,
+               "a": 1
+              }
+             }
+            ],
+            "strokes": [],
+            "characters": "Added yesterday",
+            "style": {
+             "fontFamily": "IBM Plex Sans",
+             "fontWeight": 400,
+             "fontSize": 14,
+             "textAlignHorizontal": "LEFT",
+             "lineHeightPx": 20
+            }
+           }
+          ]
+         },
+         {
+          "id": "1:16",
+          "name": "Payee row",
+          "type": "FRAME",
+          "absoluteBoundingBox": {
+           "x": 20,
+           "y": 451,
+           "width": 350,
+           "height": 72
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "cornerRadius": 8,
+          "interactions": [
+           {
+            "trigger": {
+             "type": "ON_CLICK"
+            },
+            "actions": []
+           }
+          ],
+          "children": [
+           {
+            "id": "1:14",
+            "name": "Riverside Rentals",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 36,
+             "y": 463,
+             "width": 240,
+             "height": 22
+            },
+            "fills": [
+             {
+              "type": "SOLID",
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.0784313725490196,
+               "g": 0.12941176470588237,
+               "b": 0.16470588235294117,
+               "a": 1
+              }
+             }
+            ],
+            "strokes": [],
+            "characters": "Riverside Rentals",
+            "style": {
+             "fontFamily": "IBM Plex Sans",
+             "fontWeight": 500,
+             "fontSize": 16,
+             "textAlignHorizontal": "LEFT",
+             "lineHeightPx": 22
+            }
+           },
+           {
+            "id": "1:15",
+            "name": "Added 9 January",
+            "type": "TEXT",
+            "absoluteBoundingBox": {
+             "x": 36,
+             "y": 489,
+             "width": 240,
+             "height": 20
+            },
+            "fills": [
+             {
+              "type": "SOLID",
+              "blendMode": "NORMAL",
+              "color": {
+               "r": 0.6039215686274509,
+               "g": 0.6588235294117647,
+               "b": 0.6862745098039216,
+               "a": 1
+              }
+             }
+            ],
+            "strokes": [],
+            "characters": "Added 9 January",
+            "style": {
+             "fontFamily": "IBM Plex Sans",
+             "fontWeight": 400,
+             "fontSize": 14,
+             "textAlignHorizontal": "LEFT",
+             "lineHeightPx": 20
+            }
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "id": "1:19",
+        "name": "Button",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 20,
+         "y": 752,
+         "width": 350,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 1.0,
+           "g": 1.0,
+           "b": 1.0,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "cornerRadius": 8,
+        "children": [
+         {
+          "id": "1:18",
+          "name": "Add a new payee",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 20,
+           "y": 765.0,
+           "width": 350,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0392156862745098,
+             "g": 0.32941176470588235,
+             "b": 0.40784313725490196,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Add a new payee",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 600,
+           "fontSize": 16,
+           "textAlignHorizontal": "CENTER",
+           "lineHeightPx": 22
+          }
+         }
+        ],
+        "componentId": "9:1"
+       }
+      ]
+     },
+     {
+      "id": "1:37",
+      "name": "2 Enter amount",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 450,
+       "y": 0,
+       "width": 390,
+       "height": 844
+      },
+      "fills": [
+       {
+        "type": "SOLID",
+        "blendMode": "NORMAL",
+        "color": {
+         "r": 0.9529411764705882,
+         "g": 0.9647058823529412,
+         "b": 0.9686274509803922,
+         "a": 1
+        }
+       }
+      ],
+      "strokes": [],
+      "children": [
+       {
+        "id": "1:35",
+        "name": "Back button",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+         "x": 470,
+         "y": 56,
+         "width": 44,
+         "height": 44
+        },
+        "fills": [],
+        "strokes": [],
+        "interactions": [
+         {
+          "trigger": {
+           "type": "ON_CLICK"
+          },
+          "actions": []
+         }
+        ],
+        "children": [
+         {
+          "id": "1:34",
+          "name": "Vector",
+          "type": "VECTOR",
+          "absoluteBoundingBox": {
+           "x": 474,
+           "y": 71,
+           "width": 12,
+           "height": 12
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.12941176470588237,
+             "b": 0.16470588235294117,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": []
+         }
+        ]
+       },
+       {
+        "id": "1:36",
+        "name": "Amount",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 526,
+         "y": 64,
+         "width": 250,
+         "height": 28
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.12941176470588237,
+           "b": 0.16470588235294117,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Amount",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 600,
+         "fontSize": 20,
+         "textAlignHorizontal": "LEFT",
+         "lineHeightPx": 28
+        }
+       },
+       {
+        "id": "1:24",
+        "name": "To Maria Santos",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 470,
+         "y": 128,
+         "width": 350,
+         "height": 22
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.12941176470588237,
+           "b": 0.16470588235294117,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "To Maria Santos",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 500,
+         "fontSize": 16,
+         "textAlignHorizontal": "LEFT",
+         "lineHeightPx": 22
+        }
+       },
+       {
+        "id": "1:27",
+        "name": "Amount",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 470,
+         "y": 176,
+         "width": 350,
+         "height": 20
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.12941176470588237,
+           "b": 0.16470588235294117,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Amount",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 500,
+         "fontSize": 14,
+         "textAlignHorizontal": "LEFT",
+         "lineHeightPx": 20
+        }
+       },
+       {
+        "id": "1:26",
+        "name": "Amount field",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 470,
+         "y": 204,
+         "width": 350,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 1.0,
+           "g": 1.0,
+           "b": 1.0,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.4196078431372549,
+           "g": 0.4980392156862745,
+           "b": 0.5372549019607843,
+           "a": 1
+          }
+         }
+        ],
+        "cornerRadius": 8,
+        "children": [
+         {
+          "id": "1:25",
+          "name": "250.00 EUR",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 486,
+           "y": 217,
+           "width": 318,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.12941176470588237,
+             "b": 0.16470588235294117,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "250.00 EUR",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 400,
+           "fontSize": 16,
+           "textAlignHorizontal": "LEFT",
+           "lineHeightPx": 22
+          }
+         }
+        ],
+        "strokeWeight": 1,
+        "componentId": "9:2"
+       },
+       {
+        "id": "1:30",
+        "name": "Reference",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 470,
+         "y": 280,
+         "width": 350,
+         "height": 20
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.12941176470588237,
+           "b": 0.16470588235294117,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Reference",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 500,
+         "fontSize": 14,
+         "textAlignHorizontal": "LEFT",
+         "lineHeightPx": 20
+        }
+       },
+       {
+        "id": "1:29",
+        "name": "Reference field",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 470,
+         "y": 308,
+         "width": 350,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 1.0,
+           "g": 1.0,
+           "b": 1.0,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.4196078431372549,
+           "g": 0.4980392156862745,
+           "b": 0.5372549019607843,
+           "a": 1
+          }
+         }
+        ],
+        "cornerRadius": 8,
+        "children": [
+         {
+          "id": "1:28",
+          "name": "Rent for March",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 486,
+           "y": 321,
+           "width": 318,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.12941176470588237,
+             "b": 0.16470588235294117,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Rent for March",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 400,
+           "fontSize": 16,
+           "textAlignHorizontal": "LEFT",
+           "lineHeightPx": 22
+          }
+         }
+        ],
+        "strokeWeight": 1,
+        "componentId": "9:2"
+       },
+       {
+        "id": "1:31",
+        "name": "Fee 0.50 EUR. Arrives within seconds.",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 470,
+         "y": 380,
+         "width": 350,
+         "height": 15
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.3176470588235294,
+           "g": 0.3843137254901961,
+           "b": 0.4235294117647059,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Fee 0.50 EUR. Arrives within seconds.",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 400,
+         "fontSize": 11,
+         "textAlignHorizontal": "LEFT",
+         "lineHeightPx": 15
+        }
+       },
+       {
+        "id": "1:33",
+        "name": "Button",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 470,
+         "y": 752,
+         "width": 350,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0392156862745098,
+           "g": 0.32941176470588235,
+           "b": 0.40784313725490196,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "cornerRadius": 8,
+        "children": [
+         {
+          "id": "1:32",
+          "name": "Continue",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 470,
+           "y": 765.0,
+           "width": 350,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Continue",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 600,
+           "fontSize": 16,
+           "textAlignHorizontal": "CENTER",
+           "lineHeightPx": 22
+          }
+         }
+        ],
+        "componentId": "9:1"
+       }
+      ]
+     },
+     {
+      "id": "1:50",
+      "name": "3 Review",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 900,
+       "y": 0,
+       "width": 390,
+       "height": 844
+      },
+      "fills": [
+       {
+        "type": "SOLID",
+        "blendMode": "NORMAL",
+        "color": {
+         "r": 0.9529411764705882,
+         "g": 0.9647058823529412,
+         "b": 0.9686274509803922,
+         "a": 1
+        }
+       }
+      ],
+      "strokes": [],
+      "children": [
+       {
+        "id": "1:48",
+        "name": "Frame 12",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+         "x": 920,
+         "y": 68,
+         "width": 20,
+         "height": 20
+        },
+        "fills": [],
+        "strokes": [],
+        "interactions": [
+         {
+          "trigger": {
+           "type": "ON_CLICK"
+          },
+          "actions": []
+         }
+        ],
+        "children": [
+         {
+          "id": "1:47",
+          "name": "Vector",
+          "type": "VECTOR",
+          "absoluteBoundingBox": {
+           "x": 924,
+           "y": 72,
+           "width": 12,
+           "height": 12
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.12941176470588237,
+             "b": 0.16470588235294117,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": []
+         }
+        ]
+       },
+       {
+        "id": "1:49",
+        "name": "Review",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 976,
+         "y": 64,
+         "width": 250,
+         "height": 28
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.12941176470588237,
+           "b": 0.16470588235294117,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Review",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 600,
+         "fontSize": 20,
+         "textAlignHorizontal": "LEFT",
+         "lineHeightPx": 28
+        }
+       },
+       {
+        "id": "1:44",
+        "name": "Summary",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+         "x": 920,
+         "y": 128,
+         "width": 350,
+         "height": 232
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 1.0,
+           "g": 1.0,
+           "b": 1.0,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "cornerRadius": 8,
+        "children": [
+         {
+          "id": "1:38",
+          "name": "Amount",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 936,
+           "y": 144,
+           "width": 150,
+           "height": 20
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.3176470588235294,
+             "g": 0.3843137254901961,
+             "b": 0.4235294117647059,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Amount",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 400,
+           "fontSize": 14,
+           "textAlignHorizontal": "LEFT",
+           "lineHeightPx": 20
+          }
+         },
+         {
+          "id": "1:39",
+          "name": "250.00 EUR",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 936,
+           "y": 168,
+           "width": 300,
+           "height": 39
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.12941176470588237,
+             "b": 0.16470588235294117,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "250.00 EUR",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 600,
+           "fontSize": 28,
+           "textAlignHorizontal": "LEFT",
+           "lineHeightPx": 39
+          }
+         },
+         {
+          "id": "1:40",
+          "name": "Fee",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 936,
+           "y": 224,
+           "width": 150,
+           "height": 20
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.3176470588235294,
+             "g": 0.3843137254901961,
+             "b": 0.4235294117647059,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Fee",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 400,
+           "fontSize": 14,
+           "textAlignHorizontal": "LEFT",
+           "lineHeightPx": 20
+          }
+         },
+         {
+          "id": "1:41",
+          "name": "0.50 EUR",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 936,
+           "y": 248,
+           "width": 300,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.12941176470588237,
+             "b": 0.16470588235294117,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "0.50 EUR",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 500,
+           "fontSize": 16,
+           "textAlignHorizontal": "LEFT",
+           "lineHeightPx": 22
+          }
+         },
+         {
+          "id": "1:42",
+          "name": "To",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 936,
+           "y": 288,
+           "width": 150,
+           "height": 20
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.3176470588235294,
+             "g": 0.3843137254901961,
+             "b": 0.4235294117647059,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "To",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 400,
+           "fontSize": 14,
+           "textAlignHorizontal": "LEFT",
+           "lineHeightPx": 20
+          }
+         },
+         {
+          "id": "1:43",
+          "name": "Maria Santos",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 936,
+           "y": 312,
+           "width": 300,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.12941176470588237,
+             "b": 0.16470588235294117,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Maria Santos",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 500,
+           "fontSize": 16,
+           "textAlignHorizontal": "LEFT",
+           "lineHeightPx": 22
+          }
+         }
+        ]
+       },
+       {
+        "id": "1:46",
+        "name": "Button copy",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+         "x": 920,
+         "y": 756,
+         "width": 350,
+         "height": 40
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.043137254901960784,
+           "g": 0.33725490196078434,
+           "b": 0.4196078431372549,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "cornerRadius": 4,
+        "children": [
+         {
+          "id": "1:45",
+          "name": "Send 250.00 EUR",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 920,
+           "y": 765.0,
+           "width": 350,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Send 250.00 EUR",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 600,
+           "fontSize": 16,
+           "textAlignHorizontal": "CENTER",
+           "lineHeightPx": 22
+          }
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "id": "1:60",
+      "name": "4 Confirm password",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 1350,
+       "y": 0,
+       "width": 390,
+       "height": 844
+      },
+      "fills": [
+       {
+        "type": "SOLID",
+        "blendMode": "NORMAL",
+        "color": {
+         "r": 0.9529411764705882,
+         "g": 0.9647058823529412,
+         "b": 0.9686274509803922,
+         "a": 1
+        }
+       }
+      ],
+      "strokes": [],
+      "children": [
+       {
+        "id": "1:58",
+        "name": "Back button",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+         "x": 1370,
+         "y": 56,
+         "width": 44,
+         "height": 44
+        },
+        "fills": [],
+        "strokes": [],
+        "interactions": [
+         {
+          "trigger": {
+           "type": "ON_CLICK"
+          },
+          "actions": []
+         }
+        ],
+        "children": [
+         {
+          "id": "1:57",
+          "name": "Vector",
+          "type": "VECTOR",
+          "absoluteBoundingBox": {
+           "x": 1374,
+           "y": 71,
+           "width": 12,
+           "height": 12
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.12941176470588237,
+             "b": 0.16470588235294117,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": []
+         }
+        ]
+       },
+       {
+        "id": "1:59",
+        "name": "Confirm",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 1426,
+         "y": 64,
+         "width": 250,
+         "height": 28
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.12941176470588237,
+           "b": 0.16470588235294117,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Confirm",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 600,
+         "fontSize": 20,
+         "textAlignHorizontal": "LEFT",
+         "lineHeightPx": 28
+        }
+       },
+       {
+        "id": "1:51",
+        "name": "Enter your password to send this transfe",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 1370,
+         "y": 128,
+         "width": 350,
+         "height": 22
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.12941176470588237,
+           "b": 0.16470588235294117,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Enter your password to send this transfer.",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 400,
+         "fontSize": 16,
+         "textAlignHorizontal": "LEFT",
+         "lineHeightPx": 22
+        }
+       },
+       {
+        "id": "1:54",
+        "name": "Password",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 1370,
+         "y": 176,
+         "width": 350,
+         "height": 20
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.12941176470588237,
+           "b": 0.16470588235294117,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Password",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 500,
+         "fontSize": 14,
+         "textAlignHorizontal": "LEFT",
+         "lineHeightPx": 20
+        }
+       },
+       {
+        "id": "1:53",
+        "name": "Password field",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 1370,
+         "y": 204,
+         "width": 350,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 1.0,
+           "g": 1.0,
+           "b": 1.0,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.4196078431372549,
+           "g": 0.4980392156862745,
+           "b": 0.5372549019607843,
+           "a": 1
+          }
+         }
+        ],
+        "cornerRadius": 8,
+        "children": [
+         {
+          "id": "1:52",
+          "name": "••••••••••",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 1386,
+           "y": 217,
+           "width": 318,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 0.0784313725490196,
+             "g": 0.12941176470588237,
+             "b": 0.16470588235294117,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "••••••••••",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 400,
+           "fontSize": 16,
+           "textAlignHorizontal": "LEFT",
+           "lineHeightPx": 22
+          }
+         }
+        ],
+        "strokeWeight": 1,
+        "componentId": "9:2"
+       },
+       {
+        "id": "1:56",
+        "name": "Button",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 1370,
+         "y": 752,
+         "width": 350,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0392156862745098,
+           "g": 0.32941176470588235,
+           "b": 0.40784313725490196,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "cornerRadius": 8,
+        "children": [
+         {
+          "id": "1:55",
+          "name": "Confirm",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 1370,
+           "y": 765.0,
+           "width": 350,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Confirm",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 600,
+           "fontSize": 16,
+           "textAlignHorizontal": "CENTER",
+           "lineHeightPx": 22
+          }
+         }
+        ],
+        "componentId": "9:1"
+       }
+      ]
+     },
+     {
+      "id": "1:66",
+      "name": "5 Transfer sent",
+      "type": "FRAME",
+      "absoluteBoundingBox": {
+       "x": 1800,
+       "y": 0,
+       "width": 390,
+       "height": 844
+      },
+      "fills": [
+       {
+        "type": "SOLID",
+        "blendMode": "NORMAL",
+        "color": {
+         "r": 0.9529411764705882,
+         "g": 0.9647058823529412,
+         "b": 0.9686274509803922,
+         "a": 1
+        }
+       }
+      ],
+      "strokes": [],
+      "children": [
+       {
+        "id": "1:61",
+        "name": "Check mark",
+        "type": "ELLIPSE",
+        "absoluteBoundingBox": {
+         "x": 1963,
+         "y": 240,
+         "width": 64,
+         "height": 64
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.11372549019607843,
+           "g": 0.47843137254901963,
+           "b": 0.2980392156862745,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": []
+       },
+       {
+        "id": "1:62",
+        "name": "Transfer sent",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 1820,
+         "y": 328,
+         "width": 350,
+         "height": 39
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0784313725490196,
+           "g": 0.12941176470588237,
+           "b": 0.16470588235294117,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Transfer sent",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 600,
+         "fontSize": 28,
+         "textAlignHorizontal": "CENTER",
+         "lineHeightPx": 39
+        }
+       },
+       {
+        "id": "1:63",
+        "name": "Maria Santos will receive 250.00 EUR wit",
+        "type": "TEXT",
+        "absoluteBoundingBox": {
+         "x": 1840,
+         "y": 380,
+         "width": 310,
+         "height": 22
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.3176470588235294,
+           "g": 0.3843137254901961,
+           "b": 0.4235294117647059,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "characters": "Maria Santos will receive 250.00 EUR within seconds.",
+        "style": {
+         "fontFamily": "IBM Plex Sans",
+         "fontWeight": 400,
+         "fontSize": 16,
+         "textAlignHorizontal": "CENTER",
+         "lineHeightPx": 22
+        }
+       },
+       {
+        "id": "1:65",
+        "name": "Button",
+        "type": "INSTANCE",
+        "absoluteBoundingBox": {
+         "x": 1820,
+         "y": 752,
+         "width": 350,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0392156862745098,
+           "g": 0.32941176470588235,
+           "b": 0.40784313725490196,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": [],
+        "cornerRadius": 8,
+        "children": [
+         {
+          "id": "1:64",
+          "name": "Done",
+          "type": "TEXT",
+          "absoluteBoundingBox": {
+           "x": 1820,
+           "y": 765.0,
+           "width": 350,
+           "height": 22
+          },
+          "fills": [
+           {
+            "type": "SOLID",
+            "blendMode": "NORMAL",
+            "color": {
+             "r": 1.0,
+             "g": 1.0,
+             "b": 1.0,
+             "a": 1
+            }
+           }
+          ],
+          "strokes": [],
+          "characters": "Done",
+          "style": {
+           "fontFamily": "IBM Plex Sans",
+           "fontWeight": 600,
+           "fontSize": 16,
+           "textAlignHorizontal": "CENTER",
+           "lineHeightPx": 22
+          }
+         }
+        ],
+        "componentId": "9:1"
+       }
+      ]
+     },
+     {
+      "id": "1:70",
+      "name": "Button",
+      "type": "COMPONENT_SET",
+      "absoluteBoundingBox": {
+       "x": 0,
+       "y": 1000,
+       "width": 800,
+       "height": 60
+      },
+      "fills": [],
+      "strokes": [],
+      "children": [
+       {
+        "id": "1:67",
+        "name": "State=Default",
+        "type": "COMPONENT",
+        "absoluteBoundingBox": {
+         "x": 0,
+         "y": 1000,
+         "width": 160,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0392156862745098,
+           "g": 0.32941176470588235,
+           "b": 0.40784313725490196,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": []
+       },
+       {
+        "id": "1:68",
+        "name": "State=Pressed",
+        "type": "COMPONENT",
+        "absoluteBoundingBox": {
+         "x": 200,
+         "y": 1000,
+         "width": 160,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0392156862745098,
+           "g": 0.32941176470588235,
+           "b": 0.40784313725490196,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": []
+       },
+       {
+        "id": "1:69",
+        "name": "State=Disabled",
+        "type": "COMPONENT",
+        "absoluteBoundingBox": {
+         "x": 400,
+         "y": 1000,
+         "width": 160,
+         "height": 48
+        },
+        "fills": [
+         {
+          "type": "SOLID",
+          "blendMode": "NORMAL",
+          "color": {
+           "r": 0.0392156862745098,
+           "g": 0.32941176470588235,
+           "b": 0.40784313725490196,
+           "a": 1
+          }
+         }
+        ],
+        "strokes": []
+       }
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "components": {
+  "9:1": {
+   "key": "a",
+   "name": "State=Default",
+   "componentSetId": "1:70"
+  },
+  "9:2": {
+   "key": "b",
+   "name": "Text field"
+  }
+ },
+ "componentSets": {
+  "1:70": {
+   "key": "c",
+   "name": "Button"
+  }
+ },
+ "styles": {},
+ "schemaVersion": 0
+}

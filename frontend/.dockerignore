@@ -1,0 +1,11 @@
+node_modules
+.next
+.env*
+test-results
+playwright-report
+e2e
+# Where the code was before it moved to src/. An update that is copied over an older version leaves these behind,
+# and Next.js would use them instead.
+/app
+/components
+/lib

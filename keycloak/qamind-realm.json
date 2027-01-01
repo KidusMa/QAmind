@@ -1,0 +1,28 @@
+{
+  "realm": "qamind",
+  "enabled": true,
+  "registrationAllowed": false,
+  "clients": [
+    {
+      "clientId": "qamind",
+      "name": "QAMind",
+      "secret": "qamind-dev-secret",
+      "publicClient": false,
+      "standardFlowEnabled": true,
+      "directAccessGrantsEnabled": false,
+      "redirectUris": ["http://localhost:3000/api/auth/oidc/callback"],
+      "attributes": { "pkce.code.challenge.method": "S256" }
+    }
+  ],
+  "users": [
+    {
+      "username": "dana",
+      "email": "dana@example.com",
+      "emailVerified": true,
+      "firstName": "Dana",
+      "lastName": "Reyes",
+      "enabled": true,
+      "credentials": [{ "type": "password", "value": "dana-dev-password", "temporary": false }]
+    }
+  ]
+}

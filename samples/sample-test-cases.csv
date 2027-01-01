@@ -1,0 +1,19 @@
+Priority,Test Scenario,Descriptions,Preconditions,Test Steps,Expected Result,Actual Result
+High,Verify that a customer can sign in with a valid email and password,"This test verifies that a registered customer reaches the home page after signing in.","The application is open in the browser.
+The customer has an account.","1. Open the QAMind Bank website.
+2. Click the ""Sign in"" button.
+3. Enter a valid email in the ""Email"" field.
+4. Enter the matching password in the ""Password"" field.
+5. Click the ""Sign in"" button.
+Test data:
+Email: ana@example.com
+Password: demo-password","The home page should be displayed.
+The name of the customer should be shown at the top of the page.",
+Medium,Verify that a customer can search the list of past transfers by payee name,"This test verifies that the list shows only the transfers to the payee that was searched for.","The customer is signed in.
+The customer has transfers to at least two payees.","1. Open the QAMind Bank website.
+2. Click ""Transfers"" in the menu.
+3. Enter the name of a payee in the ""Search"" field.
+4. Check the list.
+Test data:
+Payee: Oak Street Dental","Only transfers to that payee should be listed.
+The newest transfer should be at the top.",

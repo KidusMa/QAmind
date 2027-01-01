@@ -1,0 +1,89 @@
+openapi: 3.0.3
+info:
+  title: Transfers API
+  version: "1.0"
+servers:
+  - url: http://localhost:9000/api
+security:
+  - customer: []
+paths:
+  /payees:
+    get:
+      summary: List saved payees
+      responses:
+        "200":
+          description: The customer's payees
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/Payee" }
+        "401": { description: Not signed in }
+  /transfers:
+    get:
+      summary: List transfers
+      parameters:
+        - { name: limit, in: query, schema: { type: integer, minimum: 1, maximum: 100 } }
+      responses:
+        "200":
+          description: The newest transfers first
+          content:
+            application/json:
+              schema:
+                type: array
+                items: { $ref: "#/components/schemas/Transfer" }
+        "401": { description: Not signed in }
+    post:
+      summary: Send an instant transfer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              type: object
+              required: [payee_id, amount]
+              properties:
+                payee_id: { type: integer, example: 1 }
+                amount: { type: number, minimum: 0.01, maximum: 5000, example: 25 }
+                reference: { type: string, maxLength: 140, example: Rent for March }
+      responses:
+        "201":
+          description: Sent
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Transfer" }
+        "401": { description: Not signed in }
+        "422": { description: Something in the request is not valid }
+  /transfers/{transfer_id}:
+    get:
+      summary: Show one transfer
+      parameters:
+        - { name: transfer_id, in: path, required: true, schema: { type: integer }, example: 1 }
+      responses:
+        "200":
+          description: The transfer
+          content:
+            application/json:
+              schema: { $ref: "#/components/schemas/Transfer" }
+        "401": { description: Not signed in }
+        "404": { description: No such transfer }
+components:
+  securitySchemes:
+    customer: { type: http, scheme: bearer }
+  schemas:
+    Payee:
+      type: object
+      required: [id, name]
+      properties:
+        id: { type: integer }
+        name: { type: string }
+    Transfer:
+      type: object
+      required: [id, payee_id, amount, fee, status]
+      properties:
+        id: { type: integer }
+        payee_id: { type: integer }
+        amount: { type: number }
+        fee: { type: number }
+        status: { type: string, enum: [sent, blocked] }
+        reference: { type: string, nullable: true }

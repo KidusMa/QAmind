@@ -1,0 +1,38 @@
+# Docker Compose adds this file to compose.yaml by itself.
+services:
+  rabbitmq:
+    environment:
+      # A job that isn't finished after this many milliseconds is given to another worker. The default is 30 minutes.
+      RABBITMQ_SERVER_ADDITIONAL_ERL_ARGS: -rabbit consumer_timeout 14400000
+
+  # Sends the traffic of load tests and the requests of security scans, so it needs to find the tested application too.
+  worker:
+    environment:
+      QAMIND_LOCALHOST_ALIAS: host.docker.internal
+    extra_hosts: ["host.docker.internal:host-gateway"]
+
+  # Opens the browser and sends the API requests of test runs.
+  runner:
+    extends: { file: compose.yaml, service: worker }
+    build: { context: ./backend, target: runner }
+    image: qamind-runner
+    command: dramatiq app.runner --queues runs --processes 1 --threads 1
+    environment:
+      # In a container, “localhost” is the container. Tests mean the computer that Docker runs on.
+      QAMIND_LOCALHOST_ALIAS: host.docker.internal
+    extra_hosts: ["host.docker.internal:host-gateway"]
+    init: true
+
+  # A small bank with mistakes in it, to try test runs on: `docker compose --profile demo up -d`
+  demo:
+    profiles: [demo]
+    build: ./backend
+    image: qamind-backend
+    command: uvicorn app.demo:app --host 0.0.0.0 --port 9000
+    ports: ["127.0.0.1:9000:9000"]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://localhost:9000')"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
